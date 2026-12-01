@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or these materials, please cite them as below."
+title: "Human-AI collaboration patterns as process contracts: prototype and study materials"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/USUARIO/human-ai-collab-patterns"
+authors:
+  - family-names: "Solarte Astaiza"
+    given-names: "María Alejandra"
+    affiliation: "Universidad del Cauca"
+  - family-names: "Mera Mera"
+    given-names: "Juan Esteban"
+    affiliation: "Universidad del Cauca"
+  - family-names: "Urbano Palomino"
+    given-names: "Juliana Andrea"
+    affiliation: "Universidad del Cauca"
+  - family-names: "Idrobo Rodriguez"
+    given-names: "Zailyn Estefany"
+    affiliation: "Universidad del Cauca"
+keywords:
+  - human-AI collaboration
+  - code review
+  - software process
+  - collaboration patterns

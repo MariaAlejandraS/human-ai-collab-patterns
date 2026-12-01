@@ -1,0 +1,9 @@
+[
+  {
+    "state": "APPROVED",
+    "user": {
+      "login": "reviewer-1"
+    },
+    "body": "LGTM"
+  }
+]

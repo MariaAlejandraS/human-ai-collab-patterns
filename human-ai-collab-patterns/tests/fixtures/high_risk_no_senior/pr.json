@@ -1,0 +1,7 @@
+{
+  "body": "## Summary\nAdds the grade average function.\n\n## AI involvement\n- [x] This PR contains AI-generated code\n- AI assistant: Gemini (Google AI Studio)\n- AI-generated parts: grades.py: average(), tests/test_grades.py\n\n## Risk\n- Risk level: high\n\n## Verification\n1. Empty list of grades returns 0.0 instead of raising ZeroDivisionError\n2. Grades outside 0-5 raise ValueError\n",
+  "user": {
+    "login": "author-dev"
+  },
+  "labels": []
+}
